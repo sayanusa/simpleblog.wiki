@@ -81,12 +81,46 @@ Response (201)
 
 ---
 
-### 
+### GET USER ACCESS BY ID
 ---
-METHOD POST (URL/register)
+METHOD GET (URL/admin/user/:id)
 
 Request Header
-> 
+> token
+
+Request Params
+> id : <userId>
+
+Response (200)
+> "data" : <user_access_data>
+
+---
+
+### DELETE ACCESS
+---
+METHOD DELETE (URL/admin/delete/:id?query)
+
+Request Header
+> token
+
+Request Params
+> id : <userId>
+
+Request Query
+> "accessId" : <access_name>
+
+Response (200)
+> "message" : "access successfully deleted!"
+
+---
+
+## 3. ARTICLE
+### CREATE ARTICLE
+---
+METHOD POST (URL/article/create)
+
+Request Header
+> token
 
 Request Body
 > 
@@ -96,42 +130,12 @@ Response
 
 ---
 
-### REGISTER
+### UPDATE ARTICLE
 ---
-METHOD POST (URL/register)
+METHOD PUT (URL/article/edit/:id)
 
 Request Header
-> 
-
-Request Body
-> 
-
-Response
-> 
-
----
-
-### REGISTER
----
-METHOD POST (URL/register)
-
-Request Header
-> 
-
-Request Body
-> 
-
-Response
-> 
-
----
-
-### REGISTER
----
-METHOD POST (URL/register)
-
-Request Header
-> 
+> token
 
 Request Body
 > 
