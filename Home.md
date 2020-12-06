@@ -123,10 +123,12 @@ Request Header
 > token
 
 Request Body
-> 
+> "title" : <br>
+"body" : 
 
-Response
-> 
+Response (201)
+> "message" : "Article created!" <br>
+"data" : <article_data>
 
 ---
 
@@ -137,14 +139,49 @@ METHOD PUT (URL/article/edit/:id)
 Request Header
 > token
 
-Request Body
-> 
+Request Params
+> id : <article_id>
 
-Response
-> 
+Request Body
+> "title" : <br>
+"body" : 
+
+Response (204)
+> "Article updated!"
 
 ---
 
+### GET ARTICLE BY ID
+---
+METHOD GET (URL/article/:id)
+
+Request Header
+> none
+
+Request Params
+> id : <article_id>
+
+Response
+> "article" : <data_article>
+
+---
+
+### GET ARTICLE BY USER ID
+---
+METHOD GET (URL/article/user)
+
+Request Header
+> token
+
+Request Body
+> none
+
+Response
+> "article" : <data_article>
+
+---
+
+## 4. ROLE
 ### REGISTER
 ---
 METHOD POST (URL/register)
@@ -190,36 +227,7 @@ Response
 
 ---
 
-### REGISTER
----
-METHOD POST (URL/register)
-
-Request Header
-> 
-
-Request Body
-> 
-
-Response
-> 
-
----
-
-### REGISTER
----
-METHOD POST (URL/register)
-
-Request Header
-> 
-
-Request Body
-> 
-
-Response
-> 
-
----
-
+## 5. ACCESS
 ### REGISTER
 ---
 METHOD POST (URL/register)
