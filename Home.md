@@ -1,7 +1,7 @@
 # Welcome to the simpleblog wiki!
 
-url = localhost:3000
-[URL](localhost:3000)
+## HEROKU URL
+https://mighty-tundra-44465.herokuapp.com
 
 ***
 ## 1. USER
