@@ -19,7 +19,7 @@ Request Body
 "gender" : <br>
 "role" : <if untick in postman, by default will assign 2 as account role, if it ticked, assign 1 as administrator>
 
-Response
+Response (200)
 > token :
 
 ---
@@ -35,7 +35,7 @@ Request Body
 >"email : <br>
 "password : <br>
 
-Response
+Response (200)
 > token :
 
 ---
@@ -50,33 +50,38 @@ Request Header
 Request Body
 > none
 
-Response
+Response (200)
 > "id" : <br>
 "userId" : <br>
 "roleId" : <br>
 "createdAt" : <br>
-"updatedAt" : <br
-"user" : <data user> <br>
-"role" : <data role>
+"updatedAt" : <br>
+"user" : <data_user> <br>
+"role" : <data_role>
 
 ---
 
-### REGISTER
+## 2. ADMIN
+### ADD ACCESS TO USER
 ---
-METHOD POST (URL/register)
+METHOD POST (URL/admin/add/:id)
 
 Request Header
-> 
+> token
 
 Request Body
-> 
+> "accessId" : "input 1 for articleStore, 2 for articleAdminUpdate, 3 for articleOwnerUpdate"
 
-Response
-> 
+Request Params
+> id : <userId>
+
+Response (201)
+> "message" : "access granted!" <br>
+"data" : <user_access_data>
 
 ---
 
-### REGISTER
+### 
 ---
 METHOD POST (URL/register)
 
