@@ -161,7 +161,7 @@ Request Header
 Request Params
 > id : <article_id>
 
-Response
+Response (200)
 > "article" : <data_article>
 
 ---
@@ -176,7 +176,7 @@ Request Header
 Request Body
 > none
 
-Response
+Response (200)
 > "article" : <data_article>
 
 ---
@@ -184,93 +184,94 @@ Response
 ## For roles and accesses data you can use db:seed:all or using this API below:
 
 ## 4. ROLE
-### REGISTER
+### GET ROLE LIST
 ---
-METHOD POST (URL/register)
+METHOD GET (URL/role)
 
 Request Header
-> 
+> none
 
 Request Body
-> 
+> none
 
-Response
-> 
+Response (200)
+> "name" : <role_name>
 
 ---
 
-### REGISTER
+### ADD ROLE
 ---
-METHOD POST (URL/register)
+METHOD POST (URL/role/add)
 
 Request Header
-> 
+> none
 
 Request Body
-> 
+> "name" : <role_name>
 
-Response
-> 
+
+Response (200)
+> "name" : <role_name>
 
 ---
 
-### REGISTER
+### DELETE ROLE
 ---
-METHOD POST (URL/register)
+METHOD DELETE (URL/role/delete/:id)
 
 Request Header
-> 
+> none
 
-Request Body
-> 
+Request Params
+> id : <role_id>
 
-Response
-> 
+Response (200)
+> "Successfully Deleted!"
 
 ---
 
 ## 5. ACCESS
-### REGISTER
+### GET ACCESS LIST
 ---
-METHOD POST (URL/register)
+METHOD GET (URL/access)
 
 Request Header
-> 
+> none
 
 Request Body
-> 
+> none
 
-Response
-> 
+Response (200)
+> "name" : <access_name>
 
 ---
 
-### REGISTER
+### ADD ACCESSES
 ---
-METHOD POST (URL/register)
+METHOD POST (URL/access/add)
 
 Request Header
-> 
+> none
 
 Request Body
-> 
+> "name" : <access_name>
 
-Response
-> 
+Response (200)
+> "name" : <access_name>
 
 ---
 
-### REGISTER
+### DELETE
 ---
-METHOD POST (URL/register)
+METHOD DELETE (URL/access/delete/:id)
 
 Request Header
-> 
+> none
 
-Request Body
-> 
+Request Params
+> id : <access_id>
 
-Response
-> 
+Response (200)
+> "name" : <access_name>
 
 ---
