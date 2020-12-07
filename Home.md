@@ -89,7 +89,7 @@ Request Header
 > token
 
 Request Params
-> id : <userId>
+> id : <user_Id>
 
 Response (200)
 > "data" : <user_access_data>
@@ -104,7 +104,7 @@ Request Header
 > token
 
 Request Params
-> id : <userId>
+> id : <user_Id>
 
 Request Query
 > "accessId" : <access_name>
@@ -180,6 +180,8 @@ Response
 > "article" : <data_article>
 
 ---
+
+## For roles and accesses data you can use db:seed:all or using this API below:
 
 ## 4. ROLE
 ### REGISTER
