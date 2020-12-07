@@ -96,7 +96,7 @@ Response (200)
 
 ---
 
-### DELETE ACCESS
+### DELETE ACCESS IN USER
 ---
 METHOD DELETE (URL/admin/delete/:id?query)
 
